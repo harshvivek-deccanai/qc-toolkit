@@ -1,0 +1,16 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# QC run artifacts
+qc_artifacts/
+candidates/
+*.junit.xml
+*.coverage
+.coverage
+
+# OS
+.DS_Store
